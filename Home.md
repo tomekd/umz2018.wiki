@@ -14,6 +14,5 @@ Dyżur:
 
 
 Materiały dodatkowe:
- * Kurs Pythona:
-  * Platforma [DataCamp](https://www.datacamp.com/) dostarcza mnóstwo interaktywnych kursów.
-  * Git jest podstawą do trzymania zadań i ich rozwiązań. W Internecie można znaleźć mnóstwo tutoriali, np. jak [ten](https://try.github.io/).
+ * Kurs Pythona: Platforma [DataCamp](https://www.datacamp.com/) dostarcza mnóstwo interaktywnych kursów.
+ * Git jest podstawą do trzymania zadań i ich rozwiązań. W Internecie można znaleźć mnóstwo tutoriali, np. jak [ten](https://try.github.io/).
