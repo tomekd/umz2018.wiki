@@ -5,7 +5,7 @@ Dyżur:
  * Wtorek, godz. 12:15 -- 13:15
  * pokój B2-36
  * *Proszę o wcześniejsze wysłanie wiadomości z informacją, że chcą Państwo przyjść i z tematem konsultacji*
- * adres e-mail:[t.dwojak@amu.edupl](t.dwojak@amu.edu.pl)
+ * e-mail:[t.dwojak@amu.edupl](t.dwojak@amu.edu.pl)
 
 Ćwiczenia będą opierać się o następujące narzędzia:
  * Python: obok języka *R*, najpopularniejszy język programowania w ML.
