@@ -6,6 +6,8 @@ Linux:
  * Powinno otworzyć się okno przeglądarki.
  * Przechodzimy do katalogu z materiałami.
 
+Proszę upewnić się, że jest uruchomiona właściwa wersja Pythona (tj. Python 3). Informacja o tym wyświetla się w prawym, górnym rogu.
+
 Przydatne skróty klawiszone:
  * ``Shift+Enter``: wykonanie zawartości komórki
  * ``Tab`` : uzupełnianie składni.  
