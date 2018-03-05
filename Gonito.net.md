@@ -1,0 +1,1 @@
+Za zajęciach bedziemy korzystać z portalu dra Filipa Gralińskiego: [Gonito](https://gonito.net). Portal posłuży nam do sprawdzania zadań. 
