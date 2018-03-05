@@ -1,7 +1,9 @@
 Większość materiałów będzie w formie interaktywnych notebooków. Będziemy korzystać do tego celu narzędzia [Jupyter](https://jupyter.org/)
 
-Instrukcja obsługi:
- * Uruchamiamy komendę ``jupyter noteboook``.
+Instrukcja obsługi -  uruchomienie:
+Linux:
+ * otwieramy terminal i wpisujemy ``jupyter notebook`` lub klikamy kombinację ``Alt+F2`` i wpisujemy `` jupyter notebook``.
+ * Powinno otworzyć się okno przeglądarki.
  * Przechodzimy do katalogu z materiałami.
 
 Przydatne skróty klawiszone:
