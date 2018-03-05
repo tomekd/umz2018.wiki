@@ -11,6 +11,8 @@ W Internecie można znaleźć wiele materiałów (tutoriali), w jaki sposób kor
  * ``git add PLIK`` : dodaje nowy plik albo nową wersję pliku do zmiany.
  * ``git commit -m "Komentarz"`` : zatwierdza wcześniej dodane (za pomcą ``git add``) pliki lub zmiany.
  * ``git push origin master`` : wysyła i aktualizuje kopię repozytorium, która znajduje się na serwerze.
+ * ``git pull`` : pobranie zmian z serwera
+
 
 
 Oczywiście, dużo narzędzie posiada obsługę gita (Visual Studio, PyCharm).
