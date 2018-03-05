@@ -18,3 +18,4 @@ Oczywiście, dużo narzędzie posiada obsługę gita (Visual Studio, PyCharm).
 Materiały:
  * [Kurs z Githuba](https://try.github.io)
  * [Oficjalny podręcznik](https://git-scm.com/book/en/v2)
+ * [Kurs na datacamp](https://www.datacamp.com/courses/introduction-to-git-for-data-science)
